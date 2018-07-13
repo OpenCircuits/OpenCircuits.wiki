@@ -6,4 +6,4 @@ OpenCircuits is an open source, easy to use, and completely free circuit designe
 
 It is currently being used at Pasadena City College for their Logic Design and Boolean Algebra class.
 
-**Quick links:** Contributing
+**Quick links:** [Contributing](https://github.com/LeonMontealegre/OpenCircuits/wiki/Contributing)
