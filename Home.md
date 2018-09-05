@@ -1,4 +1,4 @@
-![OpenCircuits Logo](https://github.com/LeonMontealegre/OpenCircuits/blob/master/site/app/public/img/icons/logo.svg)
+![OpenCircuits Logo](https://github.com/LeonMontealegre/OpenCircuits/blob/master/site/public/img/icons/logo.svg)
 
 # What is OpenCircuits?
 
