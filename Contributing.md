@@ -1,10 +1,5 @@
 This page explains how to contribute to OpenCircuits.
 
-# Get the code
-
-See [How to fork a repo](https://help.github.com/articles/fork-a-repo/)
-
-
 # Setup
 
 ## Installing
