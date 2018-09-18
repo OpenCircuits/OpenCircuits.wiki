@@ -3,3 +3,4 @@
     * [Mac](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Mac)
     * [Windows](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Windows)
     * [Docker](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Docker)
+  * [Building](https://github.com/LeonMontealegre/OpenCircuits/wiki/Building)
