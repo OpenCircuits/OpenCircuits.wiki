@@ -5,27 +5,15 @@ This page explains how to contribute to OpenCircuits.
 See [How to fork a repo](https://help.github.com/articles/fork-a-repo/)
 
 
-
 # Setup
 
 ## Installing
 
-OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing plugins.
-Once installed, run:
-`npm install`
-
-To automate building, OpenCircuits uses a tool called [Gulp](https://gulpjs.com/)
-Once installed you're all set up!
+See [installation](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation)
 
 ## Building
 
-There are 2 main ways to build:
-`gulp build`
-and
-`gulp build --release`
-
-The first one builds in the project in developer mode which makes it much easier to debug.
-The latter is the release build.
+See [building](https://github.com/LeonMontealegre/OpenCircuits/wiki/Building)
 
 ## Running
 
