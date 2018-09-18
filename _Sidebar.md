@@ -1,4 +1,5 @@
   * [Home](https://github.com/LeonMontealegre/OpenCircuits/wiki)
+  * [Contributing](https://github.com/LeonMontealegre/OpenCircuits/wiki/Contributing)
   * [Installation](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation)
     * [Mac](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Mac)
     * [Windows](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Windows)
