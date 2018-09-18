@@ -5,3 +5,4 @@
     * [Windows](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Windows)
     * [Docker](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Docker)
   * [Building](https://github.com/LeonMontealegre/OpenCircuits/wiki/Building)
+  * [Testing](https://github.com/LeonMontealegre/OpenCircuits/wiki/Testing)
