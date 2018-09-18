@@ -1,4 +1,4 @@
-This page explains how to install the necessary dependencies for OpenCircuits.
+These pages explain how to install the necessary dependencies for OpenCircuits.
 
 # Windows Install
 [Windows](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Windows)
