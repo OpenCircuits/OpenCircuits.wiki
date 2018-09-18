@@ -17,16 +17,11 @@ See [building](https://github.com/LeonMontealegre/OpenCircuits/wiki/Building)
 
 ## Running
 
-Both builds are outputted to `site/app/public/index.html`
-Simply running that in your browser of choice and your local OpenCircuits should be there!
+See [running](https://github.com/LeonMontealegre/OpenCircuits/wiki/Running)
 
 ## Unit Tests
 
-To build unit tests run
-`gulp build --tests`
-and to execute the tests run
-`gulp test`
-
+See [testing](https://github.com/LeonMontealegre/OpenCircuits/wiki/Testing)
 
 
 # Submitting your code
@@ -34,3 +29,7 @@ and to execute the tests run
 Make sure to follow our style guide (link coming soon).
 
 Before submitting – always make sure to build and run unit tests (we won't merge any request that fails Travis CI)
+
+Never push to the master branch.
+
+If you make changes put it on a new branch and make a pull request to have your changes merged into master after being reviewed.
