@@ -8,4 +8,4 @@ It is currently being used at Pasadena City College for their Logic Design and B
 
 To use OpenCircuits go to our website: [http://www.opencircuits.io/](http://www.opencircuits.io/)
 
-**Quick links:** [Contributing](https://github.com/LeonMontealegre/OpenCircuits/wiki/Contributing)
+**Quick links:** [Installation](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation)
