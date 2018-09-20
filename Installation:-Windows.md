@@ -5,7 +5,7 @@
 
 OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing with dependencies.
 
-Install [npm](https://www.npmjs.com/get-npm) here and make sure it works by typing `npm --version` in the command prompt.
+[Install npm here](https://www.npmjs.com/get-npm) and make sure it works by typing `npm --version` in the command prompt.
 
 (Note: after installing it make sure to restart command prompt so that the command gets recognized)
 
@@ -21,11 +21,23 @@ To install just type `npm install gulp-cli -g` in the command prompt.
 
 OpenCircuits' backend is currently written in PHP.
 
-To install first downlaod a zip of the PHP binaries from [here](https://windows.php.net/download)
+To install first download a zip of the PHP binaries from [here](https://windows.php.net/download)
 
 Extract the contents of the zip to a folder of your choosing (preferably a short path, i.e. `C:\PHP`)
 
-Add the path to your PATH environment variables (Search environment variables in the start menu, click on the PATH variable under User Variables, click on edit, click 'add' and paste the path and then save).
+Add the path to your PATH environment variables 
+
+* Method 1: Command line
+
+Run `setx path "C:\PHP;%path$"` (Use your specific folder for PHP)
+
+* Method 2: Through Windows
+1. Search environment variables in the start menu 
+2. Click on the PATH variable under User Variables 
+3. Click on edit 
+4. Click 'add' 
+5. Paste the path
+6. Save
 
 Restart command prompt and verify that it worked by typing `php --version`.
 
