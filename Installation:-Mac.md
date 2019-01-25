@@ -14,13 +14,6 @@ Installing is as simple as `brew install npm`
 Make sure it works by typing `npm --version` in the terminal.
 
 
-## Gulp
-
-To automate building, OpenCircuits uses a tool called [Gulp](https://gulpjs.com/)
-
-To install just type `npm install gulp-cli -g` in the command prompt.
-
-
 ## PHP + SQlite
 
 OpenCircuits' backend is currently written in PHP.
