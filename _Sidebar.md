@@ -5,4 +5,5 @@
     * [Mac](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Mac)
     * [Windows](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Windows)
   * [Building](https://github.com/LeonMontealegre/OpenCircuits/wiki/Building)
+  * [Running](https://github.com/LeonMontealegre/OpenCircuits/wiki/Running)
   * [Testing](https://github.com/LeonMontealegre/OpenCircuits/wiki/Testing)
