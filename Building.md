@@ -2,7 +2,12 @@
 
 Building your project is very simple:
 
-First navigate to the root of your OpenCircuits directory and type:
+If it is your first time building then run:
+
+`npm install`
+
+
+After that, the command is simply:
 
 `npm run build`
 
