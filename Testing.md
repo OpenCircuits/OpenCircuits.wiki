@@ -1,9 +1,5 @@
 # Testing
 
-To build unit tests run
+To run the unit tests type:
 
-`gulp build --tests`
-
-and to execute the tests run
-
-`gulp test`
+`npm run test`
