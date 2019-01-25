@@ -10,13 +10,6 @@ OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing w
 (Note: after installing it make sure to restart command prompt so that the command gets recognized)
 
 
-## Gulp
-
-To automate building, OpenCircuits uses a tool called [Gulp](https://gulpjs.com/)
-
-To install just type `npm install gulp-cli -g` in the command prompt.
-
-
 ## PHP
 
 OpenCircuits' backend is currently written in PHP.
