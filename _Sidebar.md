@@ -4,6 +4,7 @@
     * [Docker](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Docker)
     * [Mac](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Mac)
     * [Windows](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Windows)
+    * [Linux](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation:-Linux)
   * [Building](https://github.com/LeonMontealegre/OpenCircuits/wiki/Building)
   * [Running](https://github.com/LeonMontealegre/OpenCircuits/wiki/Running)
   * [Testing](https://github.com/LeonMontealegre/OpenCircuits/wiki/Testing)
