@@ -4,19 +4,19 @@ This page explains how to contribute to OpenCircuits.
 
 ## Installing
 
-See [installation](https://github.com/LeonMontealegre/OpenCircuits/wiki/Installation)
+See [installation](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation)
 
 ## Building
 
-See [building](https://github.com/LeonMontealegre/OpenCircuits/wiki/Building)
+See [building](https://github.com/OpenCircuits/OpenCircuits/wiki/Building)
 
 ## Running
 
-See [running](https://github.com/LeonMontealegre/OpenCircuits/wiki/Running)
+See [running](https://github.com/OpenCircuits/OpenCircuits/wiki/Running)
 
 ## Unit Tests
 
-See [testing](https://github.com/LeonMontealegre/OpenCircuits/wiki/Testing)
+See [testing](https://github.com/OpenCircuits/OpenCircuits/wiki/Testing)
 
 
 # Submitting your code
