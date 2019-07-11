@@ -14,18 +14,12 @@ Installing is as simple as `brew install npm`
 Make sure it works by typing `npm --version` in the terminal.
 
 
-## PHP + SQlite
+## Go
 
-OpenCircuits' backend is currently written in PHP.
+OpenCircuits' backend is currently written in Golang.
 
-To install type the following four lines: 
+To install type the following line: 
 
-`brew install php`
+`brew install go`
 
-`brew install sqlite3`
-
-`sudo apt-get install php`
-
-`sudo apt-get install php5-sqlite`
-
-Verify that it works by typing `php --version`
+Verify that it works by typing `go version`
