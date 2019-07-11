@@ -2,10 +2,6 @@
 
 Building your project is very simple:
 
-### If it is your first time building then run:
-
-`npm install`
-
 
 ### For changes to any TypeScript files, run:
 
