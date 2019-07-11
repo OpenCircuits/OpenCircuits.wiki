@@ -28,3 +28,5 @@ After installing, verify that it works by typing `go version`
 ### Gin
 
 Install using `go get -u github.com/gin-gonic/gin`
+
+[Next](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation)
