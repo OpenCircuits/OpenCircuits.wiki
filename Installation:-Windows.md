@@ -17,3 +17,7 @@ OpenCircuits' backend is currently written in Golang.
 Follow the install guide here: https://golang.org/doc/install#windows
 
 Restart command prompt and verify that it worked by typing `go version`.
+
+### Gin
+
+Install using `go get -u github.com/gin-gonic/gin`
