@@ -17,17 +17,10 @@ Then do `nvm install node` and you should be all set up!
 
 After installing, verify that it works by typing `npm --version`
 
-## PHP + SQLite
+## Go
 
-OpenCircuits' backend is currently written in PHP, and our DB languages is SQLite.
+OpenCircuits' backend is currently written in Golang.
 
-For Ubuntu, type `sudo apt-get install php php-sqlite3`
+To install, follow the instructions here: https://golang.org/doc/install#tarball
 
-For Arch-based distributions, install the `php` and `php-sqlite` packages from the `extra` repository and uncomment the following lines in `/etc/php/php.ini`:
-
-```
-extension=pdo_sqlite
-extension=sqlite3
-```
-
-After installing, verify that it works by typing `php --version`
+After installing, verify that it works by typing `go version`
