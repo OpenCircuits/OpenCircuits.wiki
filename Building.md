@@ -16,6 +16,6 @@ Building your project is very simple:
 
 `npm run build:go`
 
-Note: when changing Go code, you have to restart the OpenCircuits server after running the above command  
+_Note: when changing Go code, you have to restart the OpenCircuits server after running the above command_
 
 And that's it! All the files are then put into the directory's 'build' folder.
