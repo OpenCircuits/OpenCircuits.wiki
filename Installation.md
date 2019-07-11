@@ -1,7 +1,7 @@
 These pages explain how to install and setup OpenCircuits.
 
-## Dependencies
-First, make sure to install the necessary dependencies [here](https://github.com/OpenCircuits/OpenCircuits/wiki/Pre-Installation)
+# Dependencies (do first)
+**Make sure to install the necessary dependencies** [here](https://github.com/OpenCircuits/OpenCircuits/wiki/Pre-Installation)
 
 ## Installation
 After that, the first step is to clone the repo into your GOPATH.  
