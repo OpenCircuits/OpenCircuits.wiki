@@ -10,7 +10,7 @@ OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing w
 (Note: after installing it make sure to restart command prompt so that the command gets recognized)
 
 
-## PHP
+## Go
 
 OpenCircuits' backend is currently written in Golang.
 
