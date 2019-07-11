@@ -23,3 +23,7 @@ To install type the following line:
 `brew install go`
 
 Verify that it works by typing `go version`
+
+### Gin
+
+Install using `go get -u github.com/gin-gonic/gin`
