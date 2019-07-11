@@ -1,6 +1,6 @@
   * [Home](https://github.com/OpenCircuits/OpenCircuits/wiki)
   * [Contributing](https://github.com/OpenCircuits/OpenCircuits/wiki/Contributing)
-  * [Installation](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation)
+  * [Pre-Installation](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation)
     * [Docker](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation:-Docker)
     * [Mac](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation:-Mac)
     * [Windows](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation:-Windows)
