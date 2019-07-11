@@ -7,12 +7,12 @@ Building your project is very simple:
 `npm install`
 
 
-### For changes to any TypeScript files in site/public/ts, run:
+### For changes to any TypeScript files, run:
 
 `npm run build`
 
 
-### For changes to any Go files in site/go or Template files in site/public/templates, run:
+### For changes to any Go/Template files, run:
 
 `npm run build:go`
 
