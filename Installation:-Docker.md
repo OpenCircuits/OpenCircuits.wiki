@@ -2,11 +2,16 @@
 
 For information on installing Docker on your machine, see the Docker docs [here](https://docs.docker.com/install/).
 
+### To build the Docker image, simply run:
 
-A machine with Docker can run the following command to start a container of OpenCircuits:
+`npm run build:docker`
 
-`curl -s https://raw.githubusercontent.com/OpenCircuits/OpenCircuits/master/docker_run.sh | sudo bash`
+### To start the Docker container, simply run:
 
-Alternatively, the `docker_*` scripts in the project directory are set up for easy accessibility.
+`npm run start:docker`
+
+### To stop and remove the Docker container, simply run:
+
+`npm run stop:docker`
 
 Builds of Docker images are available on the [Docker Hub](https://hub.docker.com/r/opencircuits/opencircuits/) and are built and [tagged for each branch](https://hub.docker.com/r/opencircuits/opencircuits/tags/) of the repository.
