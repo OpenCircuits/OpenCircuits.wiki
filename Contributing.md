@@ -2,6 +2,10 @@ This page explains how to contribute to OpenCircuits.
 
 # Setup
 
+## Pre-Installation
+
+See [pre-installation](https://github.com/OpenCircuits/OpenCircuits/wiki/Pre-Installation)
+
 ## Installing
 
 See [installation](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation)
@@ -25,9 +29,7 @@ Make sure to follow our style guide (link coming soon).
 
 Before submitting – always make sure to build and run unit tests (we won't merge any request that fails Travis CI)
 
-Never push to the master branch.
-
-If you make changes put it on a new branch and make a pull request to have your changes merged into master after being reviewed.
+Pushing directly to the master branch is prohibited so if you make changes put it on a new branch and make a pull request to have your changes merged into master after being reviewed.
 
 # Old Code
 
