@@ -9,7 +9,7 @@ We highly recommend installing [homebrew](https://brew.sh/) as it makes life muc
 
 OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing with dependencies.
 
-Installing is as simple as `brew install npm` (or go to https://golang.org/dl/ and install manually)
+Installing is as simple as `brew install npm`
 
 Make sure it works by typing `npm --version` in the terminal.
 
