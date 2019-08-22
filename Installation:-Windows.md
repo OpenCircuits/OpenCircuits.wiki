@@ -14,7 +14,7 @@ OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing w
 
 OpenCircuits' backend is currently written in Golang.
 
-Follow the install guide here: https://golang.org/doc/install#windows
+Download and run the MSI installer here: https://golang.org/dl/
 
 Restart command prompt and verify that it worked by typing `go version`.
 
