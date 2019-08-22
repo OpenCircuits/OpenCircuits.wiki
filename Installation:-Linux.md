@@ -21,7 +21,7 @@ After installing, verify that it works by typing `npm --version`
 
 OpenCircuits' backend is currently written in Golang.
 
-To install, follow the instructions here: https://golang.org/doc/install#tarball
+To install, follow the instructions [here](https://golang.org/doc/install#tarball)
 
 After installing, verify that it works by typing `go version`
 
