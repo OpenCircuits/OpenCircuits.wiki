@@ -5,7 +5,7 @@
 
 OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing with dependencies.
 
-[Install npm here](https://www.npmjs.com/get-npm) and make sure it works by typing `npm --version` in the command prompt.
+[Install npm here](https://nodejs.org/en/) and make sure it works by typing `npm --version` in the command prompt.
 
 (Note: after installing it make sure to restart command prompt so that the command gets recognized)
 
