@@ -2,9 +2,9 @@ This page explains how to contribute to OpenCircuits.
 
 # Setup
 
-## Pre-Installation
+## Dependencies
 
-See [pre-installation](https://github.com/OpenCircuits/OpenCircuits/wiki/Pre-Installation)
+See [dependencies](https://github.com/OpenCircuits/OpenCircuits/wiki/Dependencies)
 
 ## Installing
 
