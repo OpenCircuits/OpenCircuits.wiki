@@ -14,6 +14,10 @@ Finally, just navigate to the directory and execute:
 
 `npm install`
 
+and then
+
+`npm run install:go`
+
 And you're all done!
 
 [Next](https://github.com/OpenCircuits/OpenCircuits/wiki/Building)
