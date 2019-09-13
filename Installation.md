@@ -4,7 +4,7 @@ These pages explain how to install and setup OpenCircuits.
 **Make sure to install the necessary dependencies** [here](https://github.com/OpenCircuits/OpenCircuits/wiki/Dependencies)
 
 ## Installation
-After that, the first step is to clone the repo and navigate into it:
+After that, the first step is to clone the repo and navigate into it:  
 `git clone https://github.com/OpenCircuits/OpenCircuits && cd ./OpenCircuits`
 
 Finally, just execute:
