@@ -17,6 +17,11 @@
 * Add analog circuit analysis methods and tools 
 * Incorporate interoperability between digital and analog components across both projects
 
+## Semester Goals
+* Build off the work and research done during last semester (Spring 2019) 
+* Research and assess different approaches to circuit analysis techniques and solutions
+* Develop plan to implement aforementioned solutions and / or utilize libraries to achieve the same goal
+
 ## NGSpice Summary
 NGSpice is a popular open source circuit simulation library. It is written in C, and is used as the back-end for multiple popular commercial circuit simulators and design tools. NGSpice uses a modified BSD license that permits us to use it. It is very well documented, with a comprehensive manual that was updated as recently as September. The main section in this manual that will be relevant to us is the section on its use as a shared library.
 
