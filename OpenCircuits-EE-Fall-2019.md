@@ -4,7 +4,7 @@
 
 ### Fall 2019
 
-### Team:
+## Team:
 
 * [![Rylan](https://github.com/Rylander77.png?size=150) Rylan Gupta (Project Manager)](https://github.com/Rylander77)
 * [![Rylan](https://github.com/Schmaj.png?size=150) Jonathan](https://github.com/Schmaj)
@@ -12,6 +12,10 @@
 * [![Rylan](https://github.com/delaneyaqua.png?size=150) Delaney](https://github.com/delaneyaqua)
 * [![Rylan](https://github.com/vincenthuang.png?size=150) Vincent](https://github.com/vincenthuang)
 
+## Project Goals:
+* Add analog componentry and functionality to OpenCircuits
+* Add analog circuit analysis methods and tools 
+* Incorporate interoperability between digital and analog components across both projects
 
 ## NGSpice Summary
 NGSpice is a popular open source circuit simulation library. It is written in C, and is used as the back-end for multiple popular commercial circuit simulators and design tools. NGSpice uses a modified BSD license that permits us to use it. It is very well documented, with a comprehensive manual that was updated as recently as September. The main section in this manual that will be relevant to us is the section on its use as a shared library.
