@@ -10,3 +10,5 @@
   * [Running](https://github.com/OpenCircuits/OpenCircuits/wiki/Running)
   * [Testing](https://github.com/OpenCircuits/OpenCircuits/wiki/Testing)
   * [References](https://github.com/OpenCircuits/OpenCircuits/wiki/References)
+___
+  * [OpenCircuits EE](https://github.com/OpenCircuits/OpenCircuits/wiki/OpenCircuits-EE-Fall-2019)
