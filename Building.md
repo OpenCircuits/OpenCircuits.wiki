@@ -4,17 +4,22 @@ Building your project is very simple:
 
 ### To quickly build everything initially, run:
 
-`npm run build:all`
+`npm run build`
+
+(*NOTE*: for windows, you need to use `npm run build-win`)
 
 
 ### For changes to any TypeScript files, run:
 
-`npm run build`
+`npm run build:js`
 
 
 ### For changes to any Go/Template files, run:
 
 `npm run build:go`
+
+(*NOTE*: for windows, you need to use `npm run build:go-win`)
+
 
 _Note: when changing Go code, you have to restart the OpenCircuits server after running the above command_
 
@@ -31,12 +36,14 @@ For making frequent changes to parts of the codebase it becomes very useful to b
 
 To do this simply run:
 
-`npm run watch:ts` for Typescript changes
+`npm run watch:digital` for Digital Typescript changes or 
+
+`npm run watch:analog` for Analog TypeScript changes
 
 `npm run watch:css` for SCSS changes
 
 or
 
-`npm run watch:all` for all changes
+`npm run watch` for all changes
 
 [Next](https://github.com/OpenCircuits/OpenCircuits/wiki/Running)
