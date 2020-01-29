@@ -4,6 +4,8 @@ Simply execute:
 
 `npm start`
 
+(`npm run start-win` for Windows)
+
 Then open a web browser and go to the URL http://localhost:8080/ and the website should appear!
 
 
