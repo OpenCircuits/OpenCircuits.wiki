@@ -8,11 +8,13 @@ Building your project is very simple:
 
 (*NOTE*: for windows, you need to use `npm run build-win`)
 
+***
 
 ### For changes to any TypeScript files, run:
 
 `npm run build:js`
 
+***
 
 ### For changes to any Go/Template files, run:
 
@@ -26,10 +28,15 @@ _Note: when changing Go code, you have to restart the OpenCircuits server after 
 And that's it! All the files are then put into the directory's 'build' folder.
 
 
+_**IF YOU RUN INTO `exec: "gcc": executable file not found in %PATH%` ON WINDOWS: [CLICK HERE](https://medium.com/@yaravind/go-sqlite-on-windows-f91ef2dacfe)**_
+
+***
+
 ### For changes to any SCSS, run:
 
 `npm run build:css`
 
+***
 
 ## Watching
 For making frequent changes to parts of the codebase it becomes very useful to build automatically when code is changes
