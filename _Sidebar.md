@@ -11,4 +11,6 @@
   * [Testing](https://github.com/OpenCircuits/OpenCircuits/wiki/Testing)
   * [References](https://github.com/OpenCircuits/OpenCircuits/wiki/References)
 ___
-  * [OpenCircuits EE](https://github.com/OpenCircuits/OpenCircuits/wiki/OpenCircuits-EE-Fall-2019)
+  * Open Circuits EE
+    * [Fall 2019 Research](https://github.com/OpenCircuits/OpenCircuits/wiki/OpenCircuits-EE-Fall-2019)
+    * [Using NGSpice](https://github.com/OpenCircuits/OpenCircuits/wiki/Using-NGSpice)
