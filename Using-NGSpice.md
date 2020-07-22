@@ -12,3 +12,9 @@ The ones we are currently interested in are the C Language console applications.
 You will also need the ngspice.dll file. [This](http://ngspice.sourceforge.net/ngspice-shared-lib/ngspice-sh_bin_win32.7z) is the sourceforge link for the 32-bit version, while [this](http://ngspice.sourceforge.net/ngspice-shared-lib/ng_start64_binaries.7z) is the sourceforge link for the 64-bit version.  
 
 The ngspice_cb directory contains 2 methods of linking to the NGSpice library. Either you can link to the library dynamically during runtime, or you can link to it statically during compilation. For our methods, we will likely do the latter. This directory also contains convenient folders with Visual Studio project files, making it much easier to traverse these examples.
+
+[Compiling NGSpice, according to the manual](http://ngspice.sourceforge.net/docs/ngspice-manual.pdf#chapter.32)  
+The manual gives a (probably) good explanation on how to compile NGSpice. For now, we are testing everything on Linux. Instructions for other operating systems will be added in the future. What follows is just a set of additional notes when following along in the manual.  
+
+In general, required packages can automatically be installed in the terminal with "sudo apt install _packageName_"  
+Packages to install: ngspice, bison, flex, libfftw3-3. If installing from git, also install autoconf, automake, and libtool.
