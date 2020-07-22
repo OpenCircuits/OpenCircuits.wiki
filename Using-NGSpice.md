@@ -16,6 +16,7 @@ The ngspice_cb directory contains 2 methods of linking to the NGSpice library. E
 [Compiling NGSpice, according to the manual](http://ngspice.sourceforge.net/docs/ngspice-manual.pdf#chapter.32)  
 The manual gives a (probably) good explanation on how to compile NGSpice. For now, we are testing everything on Linux. Instructions for other operating systems will be added in the future. What follows is just a set of additional notes when following along in the manual.  
 
-In general, required packages can automatically be installed in the terminal with "sudo apt install _packageName_"  
-Packages to install: ngspice, bison, flex, libfftw3-3. If installing from git, also install autoconf, automake, and libtool.  
-Link to the specific tarball folder [here](https://sourceforge.net/projects/ngspice/files/ng-spice-rework/32/ngspice-32.tar.gz/download). We may want to go through the tarball installation instead of using the Git, as the Git is still under development and may be unstable. The tarball is the official released distribution.
+- In general, required packages can automatically be installed in the terminal with `sudo apt install packageName`  
+- Packages to install: ngspice, bison, flex, libfftw3-3. If installing from git, also install autoconf, automake, and libtool.  
+- Link to the specific tarball folder [here](https://sourceforge.net/projects/ngspice/files/ng-spice-rework/32/ngspice-32.tar.gz/download). We may want to go through the tarball installation instead of using the Git, as the Git is still under development and may be unstable. The tarball is the official released distribution.
+- When installing for a tarball, the manual gives a ./configure command to run. In addition to the flags listed, also include the flag --with-ngshared. This will actually create the shared library that we will need to use later. The command should look like `./configure --enable-xspice --disable-debug --with-readline=yes --with-ngshared`
