@@ -21,3 +21,17 @@ The manual gives a (probably) good explanation on how to compile NGSpice. For no
 - Link to the specific tarball folder [here](https://sourceforge.net/projects/ngspice/files/ng-spice-rework/32/ngspice-32.tar.gz/download). We may want to go through the tarball installation instead of using the Git, as the Git is still under development and may be unstable. The tarball is the official released distribution.
 - When installing for a tarball, the manual gives a ./configure command to run. In addition to the flags listed, also include the flag --with-ngshared. This will actually create the shared library that we will need to use later. The command should look like `./configure --enable-xspice --disable-debug --with-readline=yes --with-ngshared`
 - When running that ./configure command, you may get an error at the end of runtime that reads "configure: error: Couldn't find GNU readline headers." If this is the case, your system itself is missing the readline.h header. You may need the lib64readline-dev package.
+
+Section 32.2.1 of the user manual explains building ngspice with MS Visual Studio.
+
+[Where the package files are]
+After you run `sudo make install`, the package's files will be installed in `/usr/local/bin`, `/usr/local/man`, `/usr/local/lib`, `/usr/local/share`, and `/usr/local/include`. The shared object file(s) `libngspice.so` is located in `/usr/local/lib`.
+
+[Running the test program]
+After installing ngspice, you can compile and run the test program of ngspice_cb. As mentioned in compile-linux-new.txt, you will have to run the following command in the `ngspice_cb` directory:
+`export LD_LIBRARY_PATH=/lib:/usr/lib:/usr/local/lib`
+For static linking of ngspice,
+`cd ng_shared_test_sl`
+`gcc main.c -m32 -Wall -s -lngspice -lpthread -ldl -o ./bin/Debug/ng_sh`
+This may give you a compilation error "unable to find -lngspice". To fix this, add the `-L` flag to the gcc command: 
+`gcc main.c -L -m32 -Wall -s -lngspice -lpthread -ldl -o ./bin/Debug/ng_sh`
