@@ -13,6 +13,7 @@ You will also need the ngspice.dll file. [This](http://ngspice.sourceforge.net/n
 
 The ngspice_cb directory contains 2 methods of linking to the NGSpice library. Either you can link to the library dynamically during runtime, or you can link to it statically during compilation. For our methods, we will likely do the latter. This directory also contains convenient folders with Visual Studio project files, making it much easier to traverse these examples.
 
+# Compiling with Linux
 [Compiling NGSpice, according to the manual](http://ngspice.sourceforge.net/docs/ngspice-manual.pdf#chapter.32)  
 The manual gives a (probably) good explanation on how to compile NGSpice. For now, we are testing everything on 64-bit Linux. Instructions for other operating systems will be added in the future. What follows is just a set of additional notes when following along in the manual.  
 
@@ -41,3 +42,14 @@ For static linking of ngspice,
 This may give you a compilation error "unable to find -lngspice". To fix this, add the `-L` flag to the gcc command:  
 `gcc main.c -L -m32 -Wall -s -lngspice -lpthread -ldl -o ./bin/Debug/ng_sh`  
 Additionally, you may need to cd into ng_shared_test_dl/bin/Debug and run the command `sudo ln -s /usr/local/lib/libngspice.so.0.0.0 /usr/local/lib/libngspicelib.so`
+
+# Compiling with MinGW32
+To install MinGW, navigate to mingw.org/wiki/Getting_Started and follow the instructions up to and including the "After Installing You Should ..." section. Read everything very carefully. You will also want to install msys, the command line interface for MinGW (this part is explained in the same guide).  
+
+To install MSYS32, this [guide](https://github.com/orlp/dev-on-windows/wiki/Installing-GCC--&-MSYS2) is very helpful.  
+```
+pacman -S gcc libtool autoconf automake bison git make
+git clone git://git.code.sf.net/p/ngspice/ngspice
+cd ngspice
+./compile_min_shared.sh
+```
