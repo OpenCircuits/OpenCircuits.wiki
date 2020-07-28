@@ -53,3 +53,4 @@ git clone git://git.code.sf.net/p/ngspice/ngspice
 cd ngspice
 ./compile_min_shared.sh
 ```
+You may get an error "unknown type name CRITICAL_SECTION", which I do not know how to fix as of this moment.
