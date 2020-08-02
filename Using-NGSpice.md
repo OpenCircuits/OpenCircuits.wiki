@@ -43,14 +43,12 @@ This may give you a compilation error "unable to find -lngspice". To fix this, a
 `gcc main.c -L -m32 -Wall -s -lngspice -lpthread -ldl -o ./bin/Debug/ng_sh`  
 Additionally, you may need to cd into ng_shared_test_dl/bin/Debug and run the command `sudo ln -s /usr/local/lib/libngspice.so.0.0.0 /usr/local/lib/libngspicelib.so`
 
-# Compiling with MinGW32
-To install MinGW, navigate to mingw.org/wiki/Getting_Started and follow the instructions up to and including the "After Installing You Should ..." section. Read everything very carefully. You will also want to install msys, the command line interface for MinGW (this part is explained in the same guide).  
-
-To install MSYS32, this [guide](https://github.com/orlp/dev-on-windows/wiki/Installing-GCC--&-MSYS2) is very helpful.  
+# Compiling with MinGW32 / MSYS2
+The shared library can be compiled using the MSYS2 shell in Windows, which can be installed and set up using this (helpful guide)[https://github.com/orlp/dev-on-windows/wiki/Installing-GCC--&-MSYS2]. 
 ```
 pacman -S gcc libtool autoconf automake bison git make
 git clone git://git.code.sf.net/p/ngspice/ngspice
 cd ngspice
 ./compile_min_shared.sh
 ```
-You may get an error "unknown type name CRITICAL_SECTION", which I do not know how to fix as of this moment.
+You may get an error: unknown type 'CRITICAL_SECTION', to which the solution is currently unknown.
