@@ -44,7 +44,7 @@ This may give you a compilation error "unable to find -lngspice". To fix this, a
 Additionally, you may need to cd into ng_shared_test_dl/bin/Debug and run the command `sudo ln -s /usr/local/lib/libngspice.so.0.0.0 /usr/local/lib/libngspicelib.so`
 
 # Compiling with MinGW32 / MSYS2
-The shared library can be compiled using the MSYS2 shell in Windows, which can be installed and set up using this (helpful guide)[https://github.com/orlp/dev-on-windows/wiki/Installing-GCC--&-MSYS2]. 
+The shared library can be compiled using the MSYS2 shell in Windows, which can be installed and set up using this [helpful guide](https://github.com/orlp/dev-on-windows/wiki/Installing-GCC--&-MSYS2). 
 ```
 pacman -S gcc libtool autoconf automake bison git make
 git clone git://git.code.sf.net/p/ngspice/ngspice
