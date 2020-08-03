@@ -52,3 +52,17 @@ cd ngspice
 ./compile_min_shared.sh
 ```
 You may get an error: unknown type 'CRITICAL_SECTION', to which the solution is currently unknown.
+
+# Coding with NGSpice
+The test program described above is a good example of how to interact with the NGSpice library. The following is an explanation on how it works/how to develop your own code. Much of this information, such as more detailed explanation of the callback functions, can also be found in section 19.3 of the NGSpice manual. 
+
+The first thing you must do is call the function ``ngSpice_Init(SendChar*, SendStat*, ControlledExit*, SendData*, SendInit-Data*, BGThreadRunning*, void)``, which takes in as input several callback functions. These functions, which must be defined and implemented by the user, are called within the NGSpice code. Their purpose to allow the library to send data back up to the user. The int return value is not used.
+- ``SendChar(char* outputreturn, int ident, void* userdata)`` is the function that will be called whenever NGSpice wants to print information to the console, i.e. stdout or stderr. This function can be as simple as a single printf statement, such as ``printf("%s\n", outputreturn);``, in addition to any necessary error checking.
+- ``SendStat(char* outputreturn, int ident, void* userdata)`` is identical to SendChar, except it's called whenever NGSpice prints raw data to the console. i.e. when it prints "tran: 5.0%" to the console in the test code.
+- ``ControlledExit(int exitstatus, bool immediate, bool quitexit, int ident, void* userdata)`` is called whenever NGSpice does a controlled exit, i.e. the "exit" command.
+- ``SendData(pvecvaluesall vdata, int numvecs, int ident, void* userdata)`` is called whenever NGSpice changes a single data point during an operation. This allows the user to update any structs that may be stored on their end. This function consequently gets called a lot. Note that NGSpice stores data as a struct. 
+- ``SendInit-Data(pvecinfoall intdata, int ident, void* userdata)`` is used to initialize the data vectors that NGSpice will be operating on.
+- ``BGThreadRunning(bool noruns, int ident, void* userdata)`` is called whenever NGSpice sends a boolean signal. The test code uses this to identify if a thread is currently running in the background. Note that the test code does not need to call ng_thread_runs in order to get this information. NGSpice automatically calls it whenever it sends a boolean signal.
+- The final input can be the object address of the calling function, i.e. "self" or "this". It's also perfectly fine to use NULL for this value.  
+
+After you call the ngSpice_Init function, it's surprisingly simple to work with the library. Simply call ``ngSpice_Command(char*)`` with a command as the input, and NGSpice handles the rest. It returns '1' upon an error, '0' otherwise. The input would be exactly like what you may put in when running NGSpice in the terminal, such "source ./adder_mos_2.cir", "tran 500p 6400NS", or even "help --all". Note that instead of calling ``ngSpice_Command("run")``, you can call ``ngSpice_Command("bg_run"), which causes NGSpice to run the operation in a background thread. Just make sure not to prematurely shut off the operation. The rest of the functions that can be called are detailed in chapter 19.3 of the manual.
