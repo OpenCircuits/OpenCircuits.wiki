@@ -1,5 +1,5 @@
 Each component has at least two SVG files to display. One of these is the one shown in the item navigation bar where you drag components from, and the other(s) are shown on the canvas when dragged and dropped.
-## itemnav SVG file
+## Itemnav SVG file
 The itemnav SVG looks like this:
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
@@ -14,7 +14,7 @@ If you're making an analog component, put your itemnav SVG file into the site/pu
 
 Additionally, you'll need to add your component as an object in either the analognavconfig.json or the digitalnavconfig.json file. Remember what you put in the `"id"` field, this will be important later. The `"label"` field is what is shown underneath the component in the itemnav, and the `"icon"` field is where you put your itemnav SVG file name.  
 
-## canvas SVG file(s)
+## Canvas SVG file(s)
 If your component is `Pressable`, which means you should be able to click on it to change its behavior (e.g. a switch or button), then you will need to create multiple SVG files. If not, then only one is required. These are similar to the itemnav SVG files:
 ```svg
 <?xml version="1.0" encoding="UTF-8"?>
@@ -53,9 +53,9 @@ Lastly, add this component to a list of `export`s in the app/analog/ts/models/ee
 export {YourComponent} from "./YourComponent";
 ```
 ## Checklist
-1. Itemnav SVG in icons folder
-2. Canvas SVG(s) in items folder
-3. Add object to analognavconfig.json or digitalnavconfig.json
-4. Update `IMAGE_FILE_NAMES` in Images.ts
-5. Make TypeScript file
-6. Add export in index.ts
+- [ ] Itemnav SVG in icons folder
+- [ ] Canvas SVG(s) in items folder
+- [ ] Add object to analognavconfig.json or digitalnavconfig.json
+- [ ] Update `IMAGE_FILE_NAMES` in Images.ts
+- [ ] Make TypeScript file
+- [ ] Add export in index.ts
