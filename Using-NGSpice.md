@@ -74,21 +74,21 @@ A netlist can be created using any text editor. There are two required lines to 
 There are a wide range of commands that will work with NGSpice once a netlist has been loaded into the program. Once the desired netlist has been created, it must be loaded into NGspice. In order to load a netlist into NGSpice, the user must first be in the correct directory. Terminal commands can be used in NGSpice to get into the right directory (ie. cd <DirectoryName>). Once in the proper directory, in order to load the netlist into NGSpice, use the command: source <filename>. Once the netlist is loaded in properly, then the user will be able type "run" into the command line and results from the netlist will be shown. A good example netlist to look at is the file [voltdiv.sp](https://github.com/OpenCircuits/OpenCircuits/blob/UnitTests/app/analog/ts/Sample%20Netlists/voltdiv.sp). This is a simple voltage divider circuit that will display the vin and vout voltages when run with NGSpice.
 
 Here is a list of some commands that can be run with NGSpice (reference source: [https://esim.fossee.in/ngspicecmd](https://esim.fossee.in/ngspicecmd)):
-help - It opens NGSpice manual and gives information about all NGSpice commands.
-listing - It prints the current netlist of the circuit.
-print v(out) or print v(3) - It prints the voltage values of corresponding node name or node number.
-plot v(out) or plot v(3) - It plots the voltage values of corresponding node name or node number.
-plot v(in1, in2) or print v(2,1) - It plots the voltage difference of two nodes.
-plot v(in1) - v(in2) or print v(2) - v(1) - It plots or prints the voltage difference of two nodes.
-plot v(in1) + v(in2) or print v(2) + v(1) - It plots or prints the voltage addition of two nodes.
-plot v(in1) * v(in2) or print v(2) * v(1) - It plots or prints the voltage multiplication of two nodes.
-plot v(in1) / v(in2) or print v(2) / v(1) - It plots or prints the voltage division of two nodes.
-plot i(vs) or print i(v1)- It prints the current values of corresponding branch. Here we have connect 0v voltage source in series(vs or v1),to find current in particular branch.
-plot i(v2) or plot i(vout) - It plots the current values of corresponding branch. Here we have connect 0v voltage source in series(vs or v1),to find current in particular branch.
-plot mag(v(2)) or print mag(v(2)) - It plots or prints magnitude values of corresponding node.
-plot db(v(2)) or print db(v(2)) - It plots or prints voltage values of corresponding node in decibel.
-plot imag(v(2)) or print imag(v(2)) - It plots or prints imaginary part of voltage values of corresponding node.
-plot phase(v(2)) or print phase(v(2))- It plots or prints phase values of corresponding node in radian.
-plot 180/PI*phase(v(2)) or print 180/PI*phase(v(2)) - It plots or prints phase values of corresponding node in degree.  
+* help - It opens NGSpice manual and gives information about all NGSpice commands.
+* listing - It prints the current netlist of the circuit.
+* print v(out) or print v(3) - It prints the voltage values of corresponding node name or node number.
+* plot v(out) or plot v(3) - It plots the voltage values of corresponding node name or node number.
+* plot v(in1, in2) or print v(2,1) - It plots the voltage difference of two nodes.
+* plot v(in1) - v(in2) or print v(2) - v(1) - It plots or prints the voltage difference of two nodes.
+* plot v(in1) + v(in2) or print v(2) + v(1) - It plots or prints the voltage addition of two nodes.
+* plot v(in1) * v(in2) or print v(2) * v(1) - It plots or prints the voltage multiplication of two nodes.
+* plot v(in1) / v(in2) or print v(2) / v(1) - It plots or prints the voltage division of two nodes.
+* plot i(vs) or print i(v1)- It prints the current values of corresponding branch. Here we have connect 0v voltage source in series(vs or v1),to find current in particular branch.
+* plot i(v2) or plot i(vout) - It plots the current values of corresponding branch. Here we have connect 0v voltage source in series(vs or v1),to find current in particular branch.
+* plot mag(v(2)) or print mag(v(2)) - It plots or prints magnitude values of corresponding node.
+* plot db(v(2)) or print db(v(2)) - It plots or prints voltage values of corresponding node in decibel.
+* plot imag(v(2)) or print imag(v(2)) - It plots or prints imaginary part of voltage values of corresponding node.
+* plot phase(v(2)) or print phase(v(2))- It plots or prints phase values of corresponding node in radian.
+* plot 180/PI*phase(v(2)) or print 180/PI*phase(v(2)) - It plots or prints phase values of corresponding node in degree.  
 
 There is still work being done to try and figure out how all these commands can be used without errors. Research is aimed toward continuing to learn how different outputs can be found and used. One current error message that is popping up when a plot command is run with NGSPice is "Can't open viewport for graphics."         
