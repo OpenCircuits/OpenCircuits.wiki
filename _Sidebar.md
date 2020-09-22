@@ -10,6 +10,8 @@
   * [Running](https://github.com/OpenCircuits/OpenCircuits/wiki/Running)
   * [Testing](https://github.com/OpenCircuits/OpenCircuits/wiki/Testing)
   * [References](https://github.com/OpenCircuits/OpenCircuits/wiki/References)
+---
+  * [Cheat Sheets](https://github.com/OpenCircuits/OpenCircuits/wiki/Cheat-Sheets)
   * [How to add a new component](https://github.com/OpenCircuits/OpenCircuits/wiki/How-to-add-a-new-component)
 ___
   * Open Circuits EE
