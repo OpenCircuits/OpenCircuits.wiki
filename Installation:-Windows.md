@@ -10,7 +10,7 @@ OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing w
 (Note: after installing it make sure to restart command prompt so that the command gets recognized)  
 
 
-*If you run into `ERR: cb.apply is not a function`: [click here](https://github.com/nodejs/help/issues/2874)
+*If you run into `ERR: cb.apply is not a function`: [click here](https://github.com/nodejs/help/issues/2874#issuecomment-663661148)
 
 
 
