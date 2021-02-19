@@ -4,9 +4,18 @@ Simply execute:
 
 `npm start`
 
-(`npm run start-win` for Windows)
+The building process will take a few seconds but then your browser should open and any changes will automatically be recompiled!
 
-Then open a web browser and go to the URL http://localhost:8080/ and the website should appear!
+
+# Compiling and running the backend
+
+To compile the backend, simply execute:  
+
+`npm run build:server`  
+
+And then to run it, execute:  
+
+`npm run start:server`  
 
 
 ## Running with Google Authentication (OPTIONAL)
