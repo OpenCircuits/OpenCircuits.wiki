@@ -9,13 +9,13 @@ The building process will take a few seconds but then your browser should open a
 
 # Compiling and running the backend
 
-To compile the backend, simply execute:  
+To compile the backend, simply execute (and pick "server"):  
 
-`npm run build:server`  
+`npm run build`  
 
-And then to run it, execute:  
+And then to run it, execute (and pick "server"):  
 
-`npm run start:server`  
+`npm start`  
 
 _**IF YOU RUN INTO `exec: "gcc": executable file not found in %PATH%` ON WINDOWS: [CLICK HERE](https://medium.com/@yaravind/go-sqlite-on-windows-f91ef2dacfe)**_
 
