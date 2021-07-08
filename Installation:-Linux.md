@@ -8,6 +8,8 @@ OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing w
 
 * For Ubuntu, type `sudo apt-get install nodejs`
 
+* For Fedora, type `sudo dnf install nodejs`
+
 * For Arch-based distributions, install the `npm` package from the `community` repository.
 
 * For gLinux, you must first install NVM (Node Version Manager) via  
@@ -15,7 +17,10 @@ OpenCircuits uses [npm](https://www.npmjs.com/) to manage building and testing w
 Make sure this works by doing `nvm --version`  
 Then do `nvm install node` and you should be all set up!
 
+Sometimes the version of `npm` in the package managers will be too old.  Update this by running `sudo npm install -g npm`
+
 After installing, verify that it works by typing `npm --version`
+
 
 ## Go
 
