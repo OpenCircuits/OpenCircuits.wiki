@@ -13,4 +13,4 @@ Finally, just execute:
 
 And you're all done!
 
-[Next](https://github.com/OpenCircuits/OpenCircuits/wiki/Building)
+[Next](https://github.com/OpenCircuits/OpenCircuits/wiki/Running)
