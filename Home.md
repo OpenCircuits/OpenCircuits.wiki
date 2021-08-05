@@ -1,11 +1,1 @@
-![OpenCircuits Logo](https://github.com/OpenCircuits/OpenCircuits/blob/master/site/public/img/icons/logo.svg)
-
-# What is OpenCircuits?
-
-OpenCircuits is an open source, easy to use, and completely free circuit designer.
-
-It is currently being used at Pasadena City College for their Logic Design and Boolean Algebra class.
-
-To use OpenCircuits go to our website: [http://www.opencircuits.io/](http://www.opencircuits.io/)
-
-**Quick links:** [Installation](https://github.com/OpenCircuits/OpenCircuits/wiki/Installation) | [Running](https://github.com/OpenCircuits/OpenCircuits/wiki/Running) | [Testing](https://github.com/OpenCircuits/OpenCircuits/wiki/Testing)
+# This wiki's content has been moved to the new docs.opencircuits.io website: http://docs.opencircuits.io/
